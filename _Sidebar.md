@@ -1,8 +1,8 @@
 # Global Functions
 * [Regex_Match](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Regex_Match)
-# Events
-* [onDiscord_Ready](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/onDiscord_Ready)
-* [onDiscord_Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/onDiscord_Message)
+# [SqDiscordEvent](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent)
+* [Ready](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Ready)
+* [Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Message)
 # [SqDiscord](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscord)
 ## [Session](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
 * [Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_Message)

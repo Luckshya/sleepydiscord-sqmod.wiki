@@ -6,7 +6,7 @@ function Bind(eventID, environment, function);
 
 Bind Discord events with squirrel functions 
 ### Parameters
-* `eventID` - `int` (enum)
+* `eventID` - `int` ([enum](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent))
 * `environment` - `object`
 * `function` - `squirrel function`
 

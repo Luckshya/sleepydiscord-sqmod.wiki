@@ -1,5 +1,5 @@
-# SqDiscord::[Ready](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Ready)
+# SqDiscordEvent::[Ready](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Ready)
 
 ```squirrel
-enum SqDiscord.Ready;
+enum SqDiscord.Ready
 ```

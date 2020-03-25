@@ -1,4 +1,4 @@
-# SqDiscord::Embed::Embed::[SetTimestamp](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetTimestamp)
+# SqDiscord::Embed::Embed::[SetTimestamp](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetTimestamp)
 
 ```squirrel
 function SetTimestamp(timestamp);

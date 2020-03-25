@@ -1,4 +1,4 @@
-# SqDiscord::Embed::[EmbedField](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField)
+# SqDiscord::Embed::[EmbedField](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedField)
 
 ```squirrel
 class SqDiscord.Embed.EmbedField();

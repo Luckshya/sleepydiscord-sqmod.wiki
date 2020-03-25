@@ -1,4 +1,4 @@
-# SqDiscord::Embed::Embed::[SetColor](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetColor)
+# SqDiscord::Embed::Embed::[SetColor](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetColor)
 
 ```squirrel
 function SetColor(color);

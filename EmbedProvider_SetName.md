@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedProvider::[SetName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedProvider_SetName)
+# SqDiscord::Embed::EmbedProvider::[SetName](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedProvider_SetName)
 
 ```squirrel
 function SetName(name);

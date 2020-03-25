@@ -1,4 +1,4 @@
-# SqDiscord::Embed::Embed::[SetType](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetType)
+# SqDiscord::Embed::Embed::[SetType](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetType)
 
 ```squirrel
 function SetType(type);

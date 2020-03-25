@@ -1,4 +1,4 @@
-# SqDiscord::Embed::Embed::[SetDescription](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetDescription)
+# SqDiscord::Embed::Embed::[SetDescription](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetDescription)
 
 ```squirrel
 function SetDescription(description);

@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedImage::[SetHeight](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage_SetHeight)
+# SqDiscord::Embed::EmbedImage::[SetHeight](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedImage_SetHeight)
 
 ```squirrel
 function SetHeight(height);

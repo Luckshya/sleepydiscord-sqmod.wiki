@@ -1,4 +1,4 @@
-# SqDiscord::Embed::Embed::[SetTitle](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetTitle)
+# SqDiscord::Embed::Embed::[SetTitle](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetTitle)
 
 ```squirrel
 function SetTitle(title);

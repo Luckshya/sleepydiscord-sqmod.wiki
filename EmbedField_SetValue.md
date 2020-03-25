@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedField::[SetValue](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField_SetValue)
+# SqDiscord::Embed::EmbedField::[SetValue](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedField_SetValue)
 
 ```squirrel
 function SetValue(value);

@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedAuthor::[SetName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor_SetName)
+# SqDiscord::Embed::EmbedAuthor::[SetName](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedAuthor_SetName)
 
 ```squirrel
 function SetName(name);

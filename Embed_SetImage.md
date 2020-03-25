@@ -1,4 +1,4 @@
-# SqDiscord::Embed::Embed::[SetImage](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetImage)
+# SqDiscord::Embed::Embed::[SetImage](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetImage)
 
 ```squirrel
 function SetImage(image);
@@ -7,7 +7,7 @@ function SetImage(image);
 Sets the image of `Embed`
 
 ### Parameters
-* `image` - [`EmbedImage`](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage)
+* `image` - [`EmbedImage`](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedImage)
 
 ### Returns
 * None

@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedThumbnail::[SetProxyURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedThumbnail_SetProxyURL)
+# SqDiscord::Embed::EmbedThumbnail::[SetProxyURL](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedThumbnail_SetProxyURL)
 
 ```squirrel
 function SetProxyURL(p_url);

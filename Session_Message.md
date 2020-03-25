@@ -1,4 +1,4 @@
-# SqDiscord::Session::[Message](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_Message)
+# SqDiscord::Session::[Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_Message)
 
 ```squirrel
 function Message(channelID, message);

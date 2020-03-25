@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedAuthor::[SetIconURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor_SetIconURL)
+# SqDiscord::Embed::EmbedAuthor::[SetIconURL](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedAuthor_SetIconURL)
 
 ```squirrel
 function SetIconURL(url);

@@ -1,4 +1,4 @@
-# SqDiscord::Embed::[EmbedAuthor](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor)
+# SqDiscord::Embed::[EmbedAuthor](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedAuthor)
 
 ```squirrel
 class SqDiscord.Embed.EmbedAuthor();

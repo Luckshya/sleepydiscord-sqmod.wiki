@@ -1,4 +1,4 @@
-# SqDiscord::Session::[GetRoleName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_GetRoleName)
+# SqDiscord::Session::[GetRoleName](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_GetRoleName)
 
 ```squirrel
 function GetRoleName(serverID, roleID);

@@ -1,4 +1,4 @@
-# SqDiscord::Embed::[EmbedThumbnail](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedThumbnail)
+# SqDiscord::Embed::[EmbedThumbnail](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedThumbnail)
 
 ```squirrel
 class SqDiscord.Embed.EmbedThumbnail();

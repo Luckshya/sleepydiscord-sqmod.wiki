@@ -1,4 +1,4 @@
-# SqDiscord::Embed::[EmbedVideo](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedVideo)
+# SqDiscord::Embed::[EmbedVideo](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedVideo)
 
 ```squirrel
 class SqDiscord.Embed.EmbedVideo();

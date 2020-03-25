@@ -1,4 +1,4 @@
-# SqDiscord::Embed::[EmbedProvider](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedProvider)
+# SqDiscord::Embed::[EmbedProvider](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedProvider)
 
 ```squirrel
 class SqDiscord.Embed.EmbedProvider();

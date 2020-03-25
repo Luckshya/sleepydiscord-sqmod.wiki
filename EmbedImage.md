@@ -1,4 +1,4 @@
-# SqDiscord::Embed::[EmbedImage](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage)
+# SqDiscord::Embed::[EmbedImage](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedImage)
 
 ```squirrel
 class SqDiscord.Embed.EmbedImage();

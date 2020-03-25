@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedProvider::[SetURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedProvider_SetURL)
+# SqDiscord::Embed::EmbedProvider::[SetURL](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedProvider_SetURL)
 
 ```squirrel
 function SetURL(url);

@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedAuthor::[SetIconProxyURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor_SetIconProxyURL)
+# SqDiscord::Embed::EmbedAuthor::[SetIconProxyURL](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedAuthor_SetIconProxyURL)
 
 ```squirrel
 function SetIconProxyURL(url);

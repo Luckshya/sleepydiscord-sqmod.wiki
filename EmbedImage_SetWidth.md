@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedImage::[SetWidth](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage_SetWidth)
+# SqDiscord::Embed::EmbedImage::[SetWidth](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedImage_SetWidth)
 
 ```squirrel
 function SetWidth(width);

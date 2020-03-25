@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedField::[SetInline](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField_SetInline)
+# SqDiscord::Embed::EmbedField::[SetInline](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedField_SetInline)
 
 ```squirrel
 function SetInline(isInline);

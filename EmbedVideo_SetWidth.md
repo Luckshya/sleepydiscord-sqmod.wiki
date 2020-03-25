@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedVideo::[SetWidth](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedVideo_SetWidth)
+# SqDiscord::Embed::EmbedVideo::[SetWidth](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedVideo_SetWidth)
 
 ```squirrel
 function SetWidth(width);

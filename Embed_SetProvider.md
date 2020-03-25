@@ -1,4 +1,4 @@
-# SqDiscord::Embed::Embed::[SetProvider](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetProvider)
+# SqDiscord::Embed::Embed::[SetProvider](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetProvider)
 
 ```squirrel
 function SetProvider(provider);
@@ -7,7 +7,7 @@ function SetProvider(provider);
 Sets the provider of `Embed`
 
 ### Parameters
-* `provider` - [`EmbedProvider`](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedProvider)
+* `provider` - [`EmbedProvider`](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedProvider)
 
 ### Returns
 * None

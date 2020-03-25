@@ -1,4 +1,4 @@
-# SqDiscord::Embed::EmbedField::[SetName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField_SetName)
+# SqDiscord::Embed::EmbedField::[SetName](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedField_SetName)
 
 ```squirrel
 function SetName(name);

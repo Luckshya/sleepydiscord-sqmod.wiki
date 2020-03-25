@@ -1,4 +1,4 @@
-# SqDiscord::Embed::Embed::[AddField](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_AddField)
+# SqDiscord::Embed::Embed::[AddField](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_AddField)
 
 ```squirrel
 function AddField(field);
@@ -7,7 +7,7 @@ function AddField(field);
 Adds a field to `Embed`
 
 ### Parameters
-* `field` - [`EmbedField`](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField)
+* `field` - [`EmbedField`](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedField)
 
 ### Returns
 * None

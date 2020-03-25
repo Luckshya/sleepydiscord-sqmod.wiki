@@ -1,6 +1,6 @@
 # Global Functions
 * [Regex_Match](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Regex_Match)
-# [SqDiscordEvent](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent)
+## [SqDiscordEvent](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent)
 * [Ready](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Ready)
 * [Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Message)
 # [SqDiscord](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscord)

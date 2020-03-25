@@ -17,3 +17,4 @@ Creates and returns an instance to class `SqDicord.Session`
 * [MessageEmbed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_MessageEmbed)
 * [SetActivity](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_SetActivity)
 * [GetRoleName](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_GetRoleName)
+* [Bind](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_Bind)

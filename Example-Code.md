@@ -1,72 +1,70 @@
 # Example code for squirrel script
 ```squirrel
-// Table to hold our Discord CSessions
-sessions <- {};
-
-// Wrapper class to manage our session
-class CDiscord	
+class MyDiscord
 {
-	session 		= null;
-	connID			= null;
+	// To hold the raw session
+	session = null;
+	
+	function constructor()
+	{
+		// Initialize the session
+		session = SqDiscord.Session();
 		
-	channels 		= null; 	
+		// Bind our events
+		session.Bind(SqDiscordEvent.Ready, this, onReady);
+    		session.Bind(SqDiscordEvent.Message, this, onMessage);
+	}
+	
+	function Connect(token)
+	{
+		session.Connect(token);
+	}
+	
+	function sendMessage(channelID, message)
+	{
+		session.Message(channelID, message);
+	}
+	
+	function sendEmbed(channelID, embed)
+	{
+		session.MessageEmbed(channelID, embed);
+	}
+	
+	// Event onReady (Very first event for doing discord related stuff)
+	function onReady()
+	{
+		::SqLog.Inf("Discord bot connection established successfully.");
+		session.Message("channel ID", "message string"); //used to send a message to the specified channel
 		
-	function constructor()	
-	{	
-		session 		= ::SqDiscord.CSession();	
-		connID			= session.ConnID;	
-			
-		channels		= { "general" : "channed ID" };	
-			
-		::sessions.rawset(connID, this);	
-	}	
+		local embed = ::SqDiscord.Embed.Embed();
+		embed.SetTitle("title here");
+		embed.SetDescription("description here");
 		
-	function Connect(token)	
-	{	
-		session.Connect(token);	
-	}	
+		local field = ::SqDiscord.Embed.EmbedField();
+		field.SetName("field #1");
+		field.SetValue("value");
+
+		embed.AddField(field);
+		sendEmbed("channel ID", embed);
 		
-	function sendMessage(channelID, message)	
-	{	
-		session.Message(channelID, message);	
-	}	
+		sendMessage("channel ID", "message here");
+	}
+	
+	// Event onMessage is called when a message is recieved to an acessible channel to bot
+	function onMessage(channelID, author, authorNick, authorID, roles, message)
+	{
+		::SqLog.Inf("Channel ID: " + channelID);
+		::SqLog.Inf("Author: " + author);
+		::SqLog.Inf("Author Nick: " + authorNick);
+		::SqLog.Inf("Author ID: " + authorID);
+		::SqLog.Inf("Message: " + message);
 		
-	function sendEmbed(channelID, embed)	
-	{	
-		session.MessageEmbed(channelID, embed);	
-	}	
-		
-	function onReady()	
-	{	
-		local embed = ::SqDiscord.Embed.Embed();	
-		embed.SetTitle("Title");	
-		embed.SetDescription("Description");	
-			
-		sendEmbed(channels["general"], embed);	
-	}	
-		
-	function onMessage(channelID, author, authorNick, authorID, roles, message)	
-	{	
-		print("A message is received by Discord connection at ID: " + connID);	
-	}	
-}	
-function onDiscord_Ready(session)	
-{	
-	if(sessions.rawin(session.ConnID))	
-	{	
-		local session_s = sessions.rawget(session.ConnID);	
-		session_s.onReady();	
-	}	
-}	
-function onDiscord_Message(session, channelID, author, authorNick, authorID, roles, message)	
-{	
-	if(sessions.rawin(session.ConnID))	
-	{	
-		local session_s = sessions.rawget(session.ConnID);	
-		session_s.onMessage(channelID, author, authorNick, authorID, roles, message);	
-	}	
-}	
-local myDiscord = null;	
-myDiscord = CDiscord();	
-myDiscord.Connect("token");	
-//Important: Please use `::` (Global scope operator) to access global variables inside `CDiscord` class.
+		foreach(role in roles) {
+			::SqLog.Inf("Role: " + role);
+			::SqLog.Inf("Role Name: " + session.GetRoleName("server ID", role));
+		}
+	}
+}
+
+local myDiscord = MyDiscord();
+myDiscord.Connect("token");```

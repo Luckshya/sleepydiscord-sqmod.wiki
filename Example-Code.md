@@ -67,4 +67,4 @@ class MyDiscord
 }
 
 local myDiscord = MyDiscord();
-myDiscord.Connect("token");```
+myDiscord.Connect("token");

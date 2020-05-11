@@ -65,5 +65,5 @@ class MyDiscord
 	}
 }
 
-local myDiscord = MyDiscord();
+myDiscord <- MyDiscord();
 myDiscord.Connect("token");

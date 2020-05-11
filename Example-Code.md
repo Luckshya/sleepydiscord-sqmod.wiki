@@ -25,16 +25,15 @@ class MyDiscord
 		session.Message(channelID, message);
 	}
 	
-	function sendEmbed(channelID, embed)
+	function sendEmbed(channelID, content, embed)
 	{
-		session.MessageEmbed(channelID, embed);
+		session.MessageEmbed(channelID, content, embed);
 	}
 	
 	// Event onReady (Very first event for doing discord related stuff)
 	function onReady()
 	{
 		::SqLog.Inf("Discord bot connection established successfully.");
-		session.Message("channel ID", "message string"); //used to send a message to the specified channel
 		
 		local embed = ::SqDiscord.Embed.Embed();
 		embed.SetTitle("title here");

@@ -44,7 +44,7 @@ class MyDiscord
 		field.SetValue("value");
 
 		embed.AddField(field);
-		sendEmbed("channel ID", embed);
+		sendEmbed("channel ID", "content here", embed);
 		
 		sendMessage("channel ID", "message here");
 	}

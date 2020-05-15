@@ -8,8 +8,8 @@ Modifies the specified channel properties
 
 ### Parameters
 * `channelID` - `string`
-* `name` - `string` (use "" for no change)
-* `topic` - `string` (use "" for no change)
+* `name` - `string` (use `""` for no change)
+* `topic` - `string` (use `""` for no change)
 
 ### Returns
 * None

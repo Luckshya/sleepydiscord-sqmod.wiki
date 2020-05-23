@@ -16,7 +16,7 @@
 * [SetActivity](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_SetActivity)
 * [GetRoleName](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_GetRoleName)
 * [Bind](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_Bind)
-* [ErrorEventHandler](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_ErrorEventHandler)
+* [ErrorEventEnabled](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_ErrorEventEnabled)
 ## [Embed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedTable)
 ### [Embed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed)
 * [SetTitle](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetTitle)

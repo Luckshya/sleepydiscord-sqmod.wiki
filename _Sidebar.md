@@ -1,5 +1,3 @@
-# Welcome to the sleepydiscord-sqmod wiki!
-
 # Global Functions
 * [Regex_Match](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Regex_Match)
 # [SqDiscordEvent](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent)

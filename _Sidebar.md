@@ -1,8 +1,13 @@
+# Welcome to the sleepydiscord-sqmod wiki!
+
 # Global Functions
 * [Regex_Match](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Regex_Match)
-## [SqDiscordEvent](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent)
+# [SqDiscordEvent](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent)
 * [Ready](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Ready)
 * [Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Message)
+* [Error](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Error)
+* [Disconnect](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Disconnect)
+* [Quit](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Quit)
 # [SqDiscord](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscord)
 ## [Session](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
 * [Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_Message)
@@ -10,6 +15,8 @@
 * [EditChannel](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_EditChannel)
 * [SetActivity](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_SetActivity)
 * [GetRoleName](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_GetRoleName)
+* [Bind](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_Bind)
+* [ErrorEventEnabled](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_ErrorEventEnabled)
 ## [Embed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedTable)
 ### [Embed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed)
 * [SetTitle](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed_SetTitle)

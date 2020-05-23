@@ -13,6 +13,13 @@ class MyDiscord
 		// Bind our events
 		session.Bind(SqDiscordEvent.Ready, this, onReady);
     		session.Bind(SqDiscordEvent.Message, this, onMessage);
+		session.Bind(SqDiscordEvent.Error, this, onError);
+		session.Bind(SqDiscordEvent.Disconnect, this, onDisconnect);
+		session.Bind(SqDiscordEvent.Quit, this, onQuit);
+		
+		// If you turn it ON, make sure you log errors in onError event as no errors will be logged by default until this is enabled
+		// If you keep it disabled, the errors will be logged as usual as it used to before
+		session.ErrorEventEnabled = true;
 	}
 	
 	function Connect(token)
@@ -62,6 +69,22 @@ class MyDiscord
 			::SqLog.Inf("Role: " + role);
 			::SqLog.Inf("Role Name: " + session.GetRoleName("server ID", role));
 		}
+	}
+
+	function onError(code, message) {
+		// Log the error
+		// Can also be used to skip some errors like Error 429 and Error 5005
+		// that spams the console which are not really important to log
+		// But make sure you log all other errors as it can be used to debug incase anything bugs out
+		SqLog.Err("%d - %s", code, message);
+	}
+	
+	function onDisconnect() {
+		SqLog.Inf("Discord session has disconnected.");
+	}
+	
+	function onQuit() {
+		SqLog.Inf("Discord session has quit.")
 	}
 }
 

@@ -10,6 +10,11 @@
 * `table` [SqDiscord](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscord)
 
   * `class` [Session](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
+  * `class` [Guild](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
+  * `class` [Channel](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
+  * `class` [User](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
+  * `class` [ServerMember](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
+  * `class` [Role](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
 
   * `table` [Embed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedTable)
 

@@ -1,14 +1,12 @@
 # Welcome to the sleepydiscord-sqmod wiki!
 
-# Global Functions
+## Global Functions
 * [Regex_Match](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Regex_Match)
-# [SqDiscordEvent](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent)
-* [Ready](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Ready)
-* [Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Message)
-* [Error](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Error)
-* [Disconnect](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Disconnect)
-* [Quit](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent_Quit)
-# [SqDiscord](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscord)
+## Constants
+* `enum`[SqDiscordEvent](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordEvent)
+* `enum`[SqDiscordChanType](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordChanType)
+* `enum`[SqDiscordMsgType](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordMsgType)
+# `enum`[SqDiscord](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscord)
 ## [Session](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
 * [Message](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_Message)
 * [MessageEmbed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session_MessageEmbed)

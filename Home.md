@@ -8,8 +8,11 @@
 * `enum` [SqDiscordMsgType](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscordMsgType)
 ## Discord Types
 * `table` [SqDiscord](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/SqDiscord)
+
   * `class` [Session](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Session)
+
   * `table` [Embed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedTable)
+
     * `class` [Embed](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/Embed)
     * `class` [EmbedFooter](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedFooter)
     * `class` [EmbedImage](https://github.com/Luckshya/sleepydiscord-sqmod/wiki/EmbedImage)

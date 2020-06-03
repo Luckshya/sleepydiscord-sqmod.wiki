@@ -14,8 +14,8 @@ Used to represent a Discord Message.
 * `integer` [Type]() *Constants available here [`SqDiscordMsgType`](Enum.SqDiscordMsgType)*
 * `string` [ServerID]() *May return `null` if it is a non-guild message*
 * `string` [ChannelID]()
-* [`SqDiscord.User`]() [Author]() *May return `null`*
-* [`SqDiscord.ServerMember`]() [Member]() *May return `null`*
+* [`SqDiscord.User`](Class.SqDiscord.User) [Author]() *May return `null`*
+* [`SqDiscord.ServerMember`](Class.SqDiscord.ServerMember) [Member]() *May return `null`*
 * `string` [Content]()
 * `string` [Timestamp]()
 * `bool` [IsTTS]()

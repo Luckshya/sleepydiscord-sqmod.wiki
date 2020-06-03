@@ -63,6 +63,6 @@
 
 ---
 
-## [Example Code (with internal cache disabled)](ExampleCode.2.1)
-
+## Example Code (with internal cache disabled)
+* [Discord Session](ExampleCode.2.1)
 * [Cache Code](ExampleCode.2.2)

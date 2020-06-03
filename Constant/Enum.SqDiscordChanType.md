@@ -11,7 +11,7 @@ enum SqDiscordChanType
 ----
 
 | Name | Type |
-|---|---|---|
+|---|---|
 | **None** | `integer` |
 | **ServerText** | `integer` |
 | **DM** | `integer` |

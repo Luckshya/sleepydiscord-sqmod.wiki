@@ -11,7 +11,7 @@ enum SqDiscordMsgType
 ----
 
 | Name | Type |
-|---|---|---|
+|---|---|
 | **Default** | `integer` |
 | **RecipientAdd** | `integer` |
 | **RecipientRemove** | `integer` |

@@ -13,7 +13,7 @@ class MyDiscord
 		s_OtherChannels = {};
 		
 		session.Bind(SqDiscordEvent.Ready, this, onReady);
-    	session.Bind(SqDiscordEvent.Message, this, onMessage);
+    		session.Bind(SqDiscordEvent.Message, this, onMessage);
 		session.Bind(SqDiscordEvent.Error, this, onError);
 		
 		session.Bind(SqDiscordEvent.Guild, this, onGuild);

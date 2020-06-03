@@ -11,7 +11,7 @@ Used to represent a Discord Session.
 ## Member Properties
 
 * `bool` [ErrorEventEnabled](Property.SqDiscord.Session.ErrorEventEnabled)
-* `bool` [InternalCacheEnabled](Property.SqPlayer.InternalCacheEnabled)
+* `bool` [InternalCacheEnabled](Property.SqDiscord.Session.InternalCacheEnabled)
 
 ## Member Functions
 

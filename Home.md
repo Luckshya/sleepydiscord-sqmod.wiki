@@ -56,3 +56,12 @@
 	* `Function` [RoleEdit](Event.SqDiscord.Session.RoleEdit)
 	* `Function` [RoleDelete](Event.SqDiscord.Session.RoleDelete)
 	* `Function` [UserEdit](Event.SqDiscord.Session.UserEdit)
+
+---
+
+## [Example Code (with internal cache enabled)](ExampleCode.1)
+
+---
+
+## [Example Code (with internal cache disabled)](ExampleCode.2)
+

@@ -23,6 +23,8 @@ enum SqDiscordEvent
 
 * Cache Events
 
+| Name | Type | Description |
+|---|---|---|
 | **Guild** | `integer` | Bot joined a guild |
 | **GuildEdit** | `integer` | Some guild edited |
 | **GuildDelete** | `integer` | Bot left a guild |

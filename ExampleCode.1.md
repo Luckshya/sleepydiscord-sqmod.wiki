@@ -89,4 +89,4 @@ class MyDiscord
 }
 
 myDiscord <- MyDiscord();
-myDiscord.Connect("token here");```
+myDiscord.Connect("token here");

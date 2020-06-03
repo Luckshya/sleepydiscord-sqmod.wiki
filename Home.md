@@ -59,7 +59,8 @@
 
 ---
 
-## [Example Code (with internal cache enabled)](ExampleCode.1)
+## Example Code (with internal cache enabled)
+* [Discord Session](ExampleCode.1)
 
 ---
 

@@ -11,4 +11,4 @@ function onMessage(message);
 ```
 
 * **Parameters**:
-	* **message** [`SqDiscord.Message`](SqDiscord.Message)
+	* **message** [`SqDiscord.Message`](Class.SqDiscord.Message)

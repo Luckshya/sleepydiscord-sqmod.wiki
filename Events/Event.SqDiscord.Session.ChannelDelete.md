@@ -11,4 +11,4 @@ function onChannelDelete(channel);
 ```
 
 * **Parameters**:
-	* **message** [`SqDiscord.Channel`](Class.SqDiscord.Channel)
+	* **channel** [`SqDiscord.Channel`](Class.SqDiscord.Channel)

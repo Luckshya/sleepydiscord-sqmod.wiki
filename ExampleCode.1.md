@@ -43,15 +43,15 @@ class MyDiscord
 	function onMessage(message) {
 		SqLog.Inf("OnMessage");
 		
+		local member = message.Member;
 		local serverID = message.ServerID;
 		
-		if(serverID != null) {
-			local guild = session.GetGuild("server ID");
-			if( guild != null && message.Author != null && guild.MembersTable.rawin(message.Author.ID) ) {
-				local member = guild.MembersTable[message.Author.ID];
-				foreach(roleID in member.Roles) {
-					SqLog.Inf(session.GetRoleName("server ID", roleID));
-				}
+		if(member != null && serverID != null && s_Servers.rawin(serverID)) {
+			local server = s_Servers[serverID];
+			
+			foreach(roleID in member.Roles) {
+				local roleInfo = server.Roles[roleID];
+				SqLog.Dbg("%s - %d", roleInfo.Name, roleInfo.Position);
 			}
 		}
 	}

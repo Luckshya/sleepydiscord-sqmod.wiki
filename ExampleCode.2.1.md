@@ -65,9 +65,12 @@ class MyDiscord
 		local member = message.Member;
 		local serverID = message.ServerID;
 		
-		if(member != null && serverID != null) {
+		if(member != null && serverID != null && s_Servers.rawin(serverID)) {
+			local server = s_Servers[serverID];
+			
 			foreach(roleID in member.Roles) {
-				SqLog.Inf(session.GetRoleName(serverID, roleID));
+				local roleInfo = server.Roles[roleID];
+				SqLog.Dbg("%s - %d", roleInfo.Name, roleInfo.Position);
 			}
 		}
 	}

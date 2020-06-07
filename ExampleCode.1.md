@@ -2,15 +2,10 @@
 class MyDiscord
 {
 	session = null;
-	s_Servers = null;
-	s_OtherChannels = null;
 	
 	function constructor()
 	{
 		session = SqDiscord.Session();
-		
-		s_Servers = {};
-		s_OtherChannels = {};
 		
 		session.Bind(SqDiscordEvent.Ready, this, onReady);
     		session.Bind(SqDiscordEvent.Message, this, onMessage);
@@ -46,12 +41,9 @@ class MyDiscord
 		local member = message.Member;
 		local serverID = message.ServerID;
 		
-		if(member != null && serverID != null && s_Servers.rawin(serverID)) {
-			local server = s_Servers[serverID];
-			
+		if(member != null && serverID != null) {
 			foreach(roleID in member.Roles) {
-				local roleInfo = server.Roles[roleID];
-				SqLog.Dbg("%s - %d", roleInfo.Name, roleInfo.Position);
+				SqLog.Inf(session.GetRoleName(serverID, roleID));
 			}
 		}
 	}
